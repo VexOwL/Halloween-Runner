@@ -11,4 +11,7 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/_Application/Scenes/Game.unity
     guid: 3adcdc22cd5c345bf9168a98543f3bab
+  - enabled: 1
+    path: Assets/WebPackage/Scenes/View.unity
+    guid: d0d7d433182a64df9869c76836cba40c
   m_configObjects: {}
