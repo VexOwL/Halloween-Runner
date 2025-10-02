@@ -1,0 +1,96 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1001 &8570019834200999884
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 73303257552822722, guid: 988beeda29b4a48f89a7abd3a863a8e9,
+        type: 3}
+      propertyPath: m_Materials.Array.size
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1914748466940287142, guid: 988beeda29b4a48f89a7abd3a863a8e9,
+        type: 3}
+      propertyPath: m_Materials.Array.size
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4352535949267456769, guid: 988beeda29b4a48f89a7abd3a863a8e9,
+        type: 3}
+      propertyPath: m_Materials.Array.size
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4998556369895423227, guid: 988beeda29b4a48f89a7abd3a863a8e9,
+        type: 3}
+      propertyPath: m_Materials.Array.size
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5154133719453133798, guid: 988beeda29b4a48f89a7abd3a863a8e9,
+        type: 3}
+      propertyPath: m_Materials.Array.size
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6646647172143221454, guid: 988beeda29b4a48f89a7abd3a863a8e9,
+        type: 3}
+      propertyPath: m_Name
+      value: Iosif Boss Enemy
+      objectReference: {fileID: 0}
+    - target: {fileID: 7290823743490546688, guid: 988beeda29b4a48f89a7abd3a863a8e9,
+        type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7290823743490546688, guid: 988beeda29b4a48f89a7abd3a863a8e9,
+        type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7290823743490546688, guid: 988beeda29b4a48f89a7abd3a863a8e9,
+        type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7290823743490546688, guid: 988beeda29b4a48f89a7abd3a863a8e9,
+        type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7290823743490546688, guid: 988beeda29b4a48f89a7abd3a863a8e9,
+        type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7290823743490546688, guid: 988beeda29b4a48f89a7abd3a863a8e9,
+        type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7290823743490546688, guid: 988beeda29b4a48f89a7abd3a863a8e9,
+        type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7290823743490546688, guid: 988beeda29b4a48f89a7abd3a863a8e9,
+        type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7290823743490546688, guid: 988beeda29b4a48f89a7abd3a863a8e9,
+        type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7290823743490546688, guid: 988beeda29b4a48f89a7abd3a863a8e9,
+        type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects:
+    - {fileID: 8307677253395416861, guid: 988beeda29b4a48f89a7abd3a863a8e9, type: 3}
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 988beeda29b4a48f89a7abd3a863a8e9, type: 3}
